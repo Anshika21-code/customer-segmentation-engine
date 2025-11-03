@@ -1,0 +1,4 @@
+CustomerID,AmountSpent,PurchaseFrequency,RecencyDays
+C1,200,5,10
+C2,50,1,90
+C3,400,10,5
