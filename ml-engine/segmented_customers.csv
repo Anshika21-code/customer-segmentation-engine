@@ -1,0 +1,6 @@
+CustomerID,AmountSpent,PurchaseFrequency,RecencyDays,Cluster,Segment
+101,250.75,5,10,2,Segment-2
+102,120.5,3,45,0,Segment-0
+103,560.0,12,5,1,Segment-1
+104,80.25,2,60,0,Segment-0
+105,300.4,8,20,1,Segment-1
